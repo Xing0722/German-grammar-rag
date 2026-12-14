@@ -1,0 +1,50 @@
+{"id": "q01", "query": "德语名词的阴阳中性有没有什么常见词尾规律？复数一般怎么变？", "gold": ["1.1"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q02", "query": "什么时候用 der、ein，什么时候名词前面可以什么都不放？", "gold": ["1.2", "1.3"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q03", "query": "我想说“我没有时间”和“我不喝水”，kein 应该怎么跟名词变格？", "gold": ["1.2", "1.3"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q04", "query": "mein、sein、ihr 到底是根据谁来选，后面的词尾又根据什么变？", "gold": ["1.4"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q05", "query": "meins 和 mein 有什么区别？什么时候可以把名词省略？", "gold": ["1.4"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q06", "query": "Ich helfe ihn 还是 Ich helfe ihm？怎么判断人称代词该用哪一格？", "gold": ["1.5", "4.2"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q07", "query": "德语里表示“谁的”除了 von 加三格，还能怎么说？", "gold": ["1.6"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q08", "query": "为什么 der Student 有时候会变成 den Studenten？哪些阳性名词也这样变？", "gold": ["1.7", "1.1"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q09", "query": "man、jemand、niemand 这些词放到宾格和与格时怎么变化？", "gold": ["1.8"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q10", "query": "ein guter Wein、der gute Wein 和 guter Wein，形容词词尾为什么不一样？", "gold": ["2.1"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q11", "query": "为什么 ein Deutscher 里面 Deutsche 要大写，而且还要加 r？", "gold": ["2.2"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q12", "query": "比较级和最高级怎么构成？比较两个人时 als 和 wie 怎么选？", "gold": ["2.3"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q13", "query": "mit、für、wegen 后面分别接几格？怎么区分固定支配格的介词？", "gold": ["3.1", "3.3"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q14", "query": "in dem Park 和 in den Park 怎么区分？是不是只要有移动就用四格？", "gold": ["3.2", "3.5"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q15", "query": "wegen 后面为什么通常用二格？口语里接三格可以吗？", "gold": ["3.3"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q16", "query": "im、am、zum 这些缩写分别是怎么来的？什么时候不应该缩合？", "gold": ["3.4"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q17", "query": "去德国、在德国、从德国来，为什么分别是 nach Deutschland、in Deutschland、aus Deutschland？", "gold": ["3.5"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q18", "query": "seit drei Jahren 和 vor drei Jahren 有什么区别？如果是计划住三年该用哪个？", "gold": ["3.6"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q19", "query": "德语现在时除了表示正在发生的事，还能不能表示将来和过去开始延续到现在的事情？", "gold": ["4.1"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q20", "query": "为什么 helfen 接三格，但 fragen 接四格？动词后面的格到底由什么决定？", "gold": ["4.2", "1.5"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q21", "query": "müssen nicht 和 dürfen nicht 都是否定，为什么一个是不必、一个是不允许？", "gold": ["4.3"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q22", "query": "du、ihr 和 Sie 的命令式分别怎么构成？可分动词的前缀放在哪里？", "gold": ["4.4", "6.1"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q23", "query": "Ich wasche mich 和 Ich wasche mir die Hände 为什么一个用宾格、一个用与格？", "gold": ["4.5"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q24", "query": "sich freuen auf 和 sich freuen über 怎么区分？da- 和 wo- 复合词又怎么用？", "gold": ["4.6"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q25", "query": "为什么是 interessiert an，但 sich interessieren für？形容词、名词和动词的介词搭配会一样吗？", "gold": ["4.7", "4.6"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q26", "query": "gemacht、gefahren、verstanden、angerufen 这些过去分词的构成规则有什么区别？", "gold": ["5.1"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q27", "query": "Perfekt 什么时候用 haben，什么时候用 sein？是不是所有表示移动的动词都用 sein？", "gold": ["5.2"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q28", "query": "日常聊天讲过去时，什么时候用 Perfekt，什么时候更常用 Präteritum？", "gold": ["5.2", "5.3", "5.6"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q29", "query": "过去的一件事发生在另一件过去的事之前，应该用哪个时态？和 Perfekt 怎么区分？", "gold": ["5.4", "5.2", "5.6"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q30", "query": "Futur I 和 Futur II 分别表达什么？Futur II 是不是只表示将来完成？", "gold": ["5.5"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q31", "query": "anrufen 为什么句子里会拆开，但 besuchen 不会？怎么判断动词前缀可不可分？", "gold": ["6.1", "6.3", "6.5"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q32", "query": "德语动词前缀有没有语义规律？比如 auf-、ver-、be- 大概有什么方向？", "gold": ["6.2", "6.3", "6.5"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q33", "query": "aufstehen 在主句、从句和过去分词里，前缀分别放在哪里？", "gold": ["6.1", "6.3", "5.1"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q34", "query": "umfahren 这种带 um 的动词，怎么判断是可分还是不可分，意思又有什么不同？", "gold": ["6.4", "6.1"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q35", "query": "为什么德语句子里动词有时在第二位，有时跑到最后？句框怎么判断？", "gold": ["7.1", "7.3"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q36", "query": "nicht 和 kein 到底怎么选？如果否定的是动词、形容词或整个句子呢？", "gold": ["7.2", "1.2", "1.3"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q37", "query": "weil、obwohl、deshalb 这些词后面的语序有什么区别？", "gold": ["7.3", "7.4"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q38", "query": "表示原因、让步、条件和目的时，常用哪些从句连接方式？它们的语序一样吗？", "gold": ["7.4", "7.3"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q39", "query": "关系从句里的 der、die、das 怎么选？它们的格是看前面的名词还是从句里的作用？", "gold": ["7.5"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q40", "query": "什么时候用 zu 加动词原形？情态动词后面为什么通常不加 zu？", "gold": ["7.6", "4.3"], "style": "natural", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q41", "query": "es 的用法：什么时候 es 是代词，什么时候只是形式主语？", "gold": ["7.7"], "style": "title", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q42", "query": "被动态：werden-Passiv 和 sein-Passiv 有什么区别？", "gold": ["8.1"], "style": "title", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q43", "query": "被动替代结构：除了 werden 加过去分词，还有哪些表达？", "gold": ["8.2"], "style": "title", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q44", "query": "第二虚拟式：würde 结构和 wäre、hätte、könnte 这些形式怎么选？", "gold": ["8.3"], "style": "title", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q45", "query": "第二虚拟式进阶：过去的非现实条件句和 als ob 怎么构成？", "gold": ["8.4"], "style": "title", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q46", "query": "第一虚拟式与间接引语：什么时候用 Konjunktiv I，什么时候改用 Konjunktiv II？", "gold": ["8.5"], "style": "title", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q47", "query": "情态动词的推测与转述：muss、dürfte、soll 和 will 分别表达什么？", "gold": ["9.1"], "style": "title", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q48", "query": "特殊动词结构：lassen、scheinen zu 和 haben zu 怎么搭配？", "gold": ["9.2"], "style": "title", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q49", "query": "分词作定语：Partizip I、Partizip II 和 zu + Partizip I 有什么区别？", "gold": ["9.3"], "style": "title", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "q50", "query": "名词化与动词化：如何把 weil 从句改写成 wegen 加名词短语？", "gold": ["9.4"], "style": "title", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}

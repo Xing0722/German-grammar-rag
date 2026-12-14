@@ -1,0 +1,12 @@
+{"id": "d01", "query": "与格的定冠词是什么?", "gold": ["demo-1"], "style": "natural"}
+{"id": "d02", "query": "mit 后面要接什么格?", "gold": ["demo-2"], "style": "natural"}
+{"id": "d03", "query": "in 后面什么时候用宾格,什么时候用与格?", "gold": ["demo-3"], "style": "natural"}
+{"id": "d04", "query": "可分动词的前缀放在句子哪里?", "gold": ["demo-4"], "style": "natural"}
+{"id": "d05", "query": "现在完成时什么时候用 sein?", "gold": ["demo-5"], "style": "natural"}
+{"id": "d06", "query": "weil 引导的句子里动词放在哪里?", "gold": ["demo-6"], "style": "natural"}
+{"id": "d07", "query": "zu 和 dem 怎么缩写?", "gold": ["demo-2"], "style": "natural"}
+{"id": "d08", "query": "Wo 和 Wohin 分别用哪个格?", "gold": ["demo-3"], "style": "natural"}
+{"id": "d09", "query": "用情态动词的时候,可分动词会拆开吗?", "gold": ["demo-4"], "style": "natural"}
+{"id": "d10", "query": "规则动词的第二分词怎么构成?", "gold": ["demo-5"], "style": "natural"}
+{"id": "d11", "query": "阳性名词的宾格冠词是什么?", "gold": ["demo-1"], "style": "natural"}
+{"id": "d12", "query": "wenn 从句放在句首时,主句的动词放在哪里?", "gold": ["demo-6"], "style": "natural"}

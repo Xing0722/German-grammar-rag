@@ -1,5 +1,9 @@
-# Copyrighted textbook data and derived files
-data/
+# Copyrighted textbook data and derived files.
+# Everything under data/ is ignored except the demo corpus and the question sets
+# (those contain no textbook text).
+data/*
+!data/demo/
+!data/eval/
 
 # Python cache
 __pycache__/

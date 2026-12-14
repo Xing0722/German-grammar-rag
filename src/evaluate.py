@@ -97,7 +97,8 @@ def main() -> None:
     result = evaluate(index, questions, args.mode, args.top_sections, args.n_chunks, args.rrf_k)
 
     print(f"mode={args.mode} model={args.model if args.mode != 'bm25' else '-'} "
-          f"stopwords_dropped={args.drop_stopwords} chunks={len(index.chunks)} n={result['n']}")
+          f"stopwords_dropped={args.drop_stopwords} rerank={args.rerank} "
+          f"chunks={len(index.chunks)} n={result['n']}")
     for name, m in result["metrics"].items():
         print(f"  {name:6s} {m['mean']:.3f}  95% CI [{m['ci95'][0]:.3f}, {m['ci95'][1]:.3f}]")
     misses = [r for r in result["per_question"] if r["gold_rank"] is None]

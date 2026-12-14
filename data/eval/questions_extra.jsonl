@@ -1,0 +1,48 @@
+{"id": "h01", "query": "dem 什么时候用", "gold": ["1.2", "1.5"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h02", "query": "der Student 为什么变 den Studenten", "gold": ["1.7"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h03", "query": "名词词尾 -ung 是阴性吗", "gold": ["1.1"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h04", "query": "Genitiv 现在还有人用吗", "gold": ["1.6"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h05", "query": "jemand 的宾格是 jemanden 吗", "gold": ["1.8"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h06", "query": "形容词后面到底加 -e 还是 -en", "gold": ["2.1"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h07", "query": "比较级 gut 怎么变", "gold": ["2.3"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h08", "query": "für 后面是几格", "gold": ["3.1"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h09", "query": "trotz 接二格还是三格", "gold": ["3.3"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h10", "query": "什么时候必须说 in dem 不能缩成 im", "gold": ["3.4"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h11", "query": "auf dem Tisch 和 auf den Tisch", "gold": ["3.2"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h12", "query": "zu Hause 和 nach Hause 有什么区别", "gold": ["3.5"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h13", "query": "星期几前面用 am 还是 um", "gold": ["3.4", "3.6"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h14", "query": "几点钟怎么说,halb 是半点之前还是之后", "gold": ["3.6"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h15", "query": "trennen 这种词变位的时候 e 要不要加", "gold": ["4.1"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h16", "query": "哪些动词后面一定要接与格", "gold": ["4.2"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h17", "query": "möchte 和 will 哪个更礼貌", "gold": ["4.3"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h18", "query": "命令式 fahren 怎么变,du 和 ihr", "gold": ["4.4"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h19", "query": "sich 到底放句子哪个位置", "gold": ["7.1"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h20", "query": "warten 后面接 auf 还是 für", "gold": ["4.6"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h21", "query": "stolz 后面接什么介词", "gold": ["4.7"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h22", "query": "angerufen 是不是 gerufen 前面加 an", "gold": ["5.1"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h23", "query": "什么动词的完成时用 sein", "gold": ["5.2"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h24", "query": "Präteritum 里 war 和 hatte 怎么变", "gold": ["5.3"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h25", "query": "hatte gemacht 是什么时态", "gold": ["5.4"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h26", "query": "Ich werde ... 一定表示将来吗", "gold": ["5.5"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h27", "query": "几个时态放一起怎么选", "gold": ["5.6"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h28", "query": "aufmachen 在完成时里 ge 放哪里", "gold": ["6.1", "5.1"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h29", "query": "ver- 开头的动词是不是都不可分", "gold": ["6.5"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h30", "query": "durch 开头的动词有的拆有的不拆,怎么判断", "gold": ["6.4"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h31", "query": "ab, an, auf 这些前缀的意思", "gold": ["6.2", "6.3"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h32", "query": "动词放第二位的规则", "gold": ["7.1"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h33", "query": "nicht 放在句子哪里", "gold": ["7.2"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h34", "query": "dass 句子动词放最后吗", "gold": ["7.3"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h35", "query": "虽然...但是 用 obwohl 还是 trotzdem", "gold": ["7.4"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h36", "query": "dessen 是什么意思,怎么用", "gold": ["7.5"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h37", "query": "um ... zu 是什么意思", "gold": ["7.6"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h38", "query": "Es regnet 里的 es 是什么", "gold": ["7.7"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h39", "query": "被动句里做事的那个人怎么表示", "gold": ["8.1"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h40", "query": "能不能不用被动但是表达被动的意思", "gold": ["8.2"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h41", "query": "如果我是你,我会...  怎么说", "gold": ["8.3"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h42", "query": "wenn ich das gewusst hätte 这种句子怎么构成", "gold": ["8.4"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h43", "query": "转述别人说的话要用哪种虚拟式", "gold": ["8.5"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h44", "query": "er muss krank sein 和 er muss arbeiten 意思一样吗", "gold": ["9.1"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h45", "query": "lassen 有哪几种意思", "gold": ["9.2"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h46", "query": "der schlafende Hund 这种分词放在名词前面怎么变词尾", "gold": ["9.3"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h47", "query": "正式文章里怎么把动词改成名词", "gold": ["9.4"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}
+{"id": "h48", "query": "一个很长的德语句子怎么拆", "gold": ["9.5"], "style": "short", "author": "ai-draft", "gold_check": "llm-vs-textbook-2026-11-21"}

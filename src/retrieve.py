@@ -48,6 +48,13 @@ def retrieve(index, query: str, mode: str = "hybrid", top_sections: int = 5,
     else:
         ranked = rrf([rank_bm25(index, query, n_chunks), rank_dense(index, query, n_chunks)], rrf_k)
 
+    if index.reranker is not None and ranked:
+        # Re-order the best rerank_n chunks by cross-encoder score; the rest keep their order after them.
+        head, tail = ranked[:index.rerank_n], ranked[index.rerank_n:]
+        scores = index.reranker.score(query, [index.chunks[c]["text"] for c in head])
+        order = sorted(range(len(head)), key=lambda i: -scores[i])     # sorted() is stable
+        ranked = [head[i] for i in order] + tail
+
     by_section: dict[str, list[int]] = {}
     for ci in ranked:                      # dict keeps first-seen order = best chunk's order
         by_section.setdefault(index.chunks[ci]["section_id"], []).append(ci)

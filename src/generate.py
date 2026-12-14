@@ -20,6 +20,12 @@ SYSTEM_PROMPT = (
     "如果资料里没有答案,直接回答“资料中没有找到相关内容”,不要猜测。用中文回答,德语例句保持原文。"
 )
 CITE = re.compile(r"\[([A-Za-z0-9.\-]+)\]")
+REFUSAL = "资料中没有找到相关内容"   # the sentence SYSTEM_PROMPT tells the model to use when the sources do not answer
+
+
+def is_refusal(answer: str) -> bool:
+    """True if the model declined to answer because the sources had nothing."""
+    return REFUSAL in answer
 
 
 def build_context(sections: list[dict]) -> str:

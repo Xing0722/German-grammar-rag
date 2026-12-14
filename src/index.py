@@ -73,6 +73,8 @@ class Index:
     embedder: object | None
     embeddings: np.ndarray | None
     drop_stopwords: bool
+    reranker: object | None = None     # optional cross-encoder, see rerank.py
+    rerank_n: int = 20                 # how many top chunks the reranker re-scores
 
 
 def _cache_path(cache_dir: Path, embedder, chunks: list[dict]) -> Path:
